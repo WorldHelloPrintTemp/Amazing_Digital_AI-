@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "3D AI Builder"
+version = "1.0.0"
+id = "artifacts/ai-3d-sim"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24475
+
+[services.development]
+run = "pnpm --filter @workspace/ai-3d-sim run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/ai-3d-sim", "run", "build" ]
+publicDir = "artifacts/ai-3d-sim/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24475"
+BASE_PATH = "/"

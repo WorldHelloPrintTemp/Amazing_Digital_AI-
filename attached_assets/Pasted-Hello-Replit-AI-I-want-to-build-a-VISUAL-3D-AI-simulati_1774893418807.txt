@@ -1,0 +1,104 @@
+Hello Replit AI,
+
+I want to build a VISUAL 3D AI simulation. This is NOT a chatbot.
+
+Project Goal:
+Create a 3D world where an AI agent builds structures in real time using blocks (like Minecraft style).
+
+Core Requirements:
+
+1. 3D Engine:
+
+* Use Three.js (REQUIRED)
+* Create a 3D scene with:
+
+  * Camera
+  * Lighting
+  * Grid floor
+* Allow the user to rotate and move the camera (OrbitControls)
+
+2. World System:
+
+* A 3D grid-based world
+* The AI places cubes (blocks) in the world
+* Each block has a position (x, y, z) and a color
+* Render blocks as cubes
+
+3. AI Builder:
+
+* The AI is NOT a chatbot
+* It acts as a procedural builder
+* Every tick, it chooses an action:
+
+  * Place a block
+  * Move its focus position
+  * Change building style
+* The AI should build structures over time (not randomly spam everywhere)
+
+4. AI Focus / POV:
+
+* The AI has a current position (x, y, z)
+* Show a small UI panel (top-left) displaying:
+
+  * Current position
+  * Current action
+* Optionally highlight the block the AI is focusing on
+
+5. UI Layout:
+
+* Main screen: 3D canvas
+* Right sidebar (toggleable):
+
+  * Input for inspiration words
+  * Image upload button
+* Top controls:
+
+  * Start button
+  * Stop/Pause button
+  * Reset world button
+  * Speed slider
+
+6. Inspiration System:
+
+* Words affect behavior:
+
+  * "City" → structured buildings
+  * "Chaos" → random placement
+  * "Tower" → builds upward
+* Image upload:
+
+  * Extract dominant colors
+  * Use those colors for blocks
+
+7. AI Loop:
+
+* Use requestAnimationFrame or setInterval
+* Run continuously when "Start" is pressed
+* Stop when paused
+
+8. Code Structure:
+
+* main.js → setup + loop
+* world.js → block/grid system
+* ai.js → decision making
+* ui.js → buttons + sidebar
+
+9. Visual Feedback:
+
+* Smooth camera movement
+* Blocks appear in real time
+* Use basic lighting (ambient + directional)
+
+10. IMPORTANT:
+
+* Do NOT create a chatbot
+* Do NOT focus on text output
+* This must be a real-time 3D simulation
+
+Start by building a simple prototype:
+
+* 3D scene
+* AI placing random cubes near its position
+* Start/Stop working
+
+Then expand with smarter AI and inspiration system.

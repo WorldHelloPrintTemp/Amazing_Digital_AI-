@@ -1,0 +1,165 @@
+Hello Replit AI,
+
+This is an UPGRADE to my existing 3D AI world project. Do NOT restart or replace the current project. Build on top of what already exists.
+
+Current state:
+
+* 3D world using Three.js
+* AI places blocks over time
+* UI with controls and inspiration system
+
+Now extend it with the following features:
+
+---
+
+1. Physical AI Agent (VERY IMPORTANT)
+
+---
+
+* Create a visible character in the world (simple model is fine: capsule, cube, or stick figure)
+* The AI must have:
+
+  * Position (x, y, z)
+  * Movement (walking, not teleporting)
+* Animate movement smoothly between positions
+* The AI should walk to where it wants to build BEFORE placing a block
+
+---
+
+2. Building Behavior Upgrade
+
+---
+
+* The AI can ONLY place blocks near itself (small radius)
+* It must:
+
+  1. Decide a target position
+  2. Walk there
+  3. Place the block
+* Reduce block size to make building more detailed (smaller cubes)
+
+---
+
+3. Memory + Learning System
+
+---
+
+* Add a simple memory system:
+
+  * Store previous builds (positions, shapes, patterns)
+* Add a basic learning mechanism:
+
+  * If rewarded, increase likelihood of repeating similar patterns
+  * If not rewarded, reduce likelihood
+* This does NOT need real machine learning:
+
+  * Use weighted randomness / preference system
+
+---
+
+4. Reward System
+
+---
+
+* Add UI buttons:
+
+  * "Reward AI"
+  * "Penalize AI"
+* When reward is given:
+
+  * Save current structure pattern as "good"
+  * Increase probability of similar behavior
+* When penalized:
+
+  * Reduce probability of current behavior
+
+---
+
+5. Interaction (Chat, but controlled)
+
+---
+
+* Add a small chat panel (bottom corner)
+* You can send short messages to the AI
+
+IMPORTANT:
+
+* The AI should NOT become a full chatbot
+
+* Keep responses SHORT and state-based, like:
+
+  * "I am building a tower"
+  * "I will try something different"
+  * "I learned that you liked this"
+
+* Responses should reflect:
+
+  * Current goal
+  * Recent rewards
+
+---
+
+6. AI Goals / Intent
+
+---
+
+* Give the AI a current "goal", such as:
+
+  * Build a tower
+  * Build wide structure
+  * Use certain colors
+* Display current goal in UI
+* Goals should change based on:
+
+  * Inspiration input
+  * Rewards
+
+---
+
+7. Visual Feedback
+
+---
+
+* Highlight the block the AI is about to place
+* Show its path (optional line or indicator)
+* Smooth animations for:
+
+  * Walking
+  * Block placement
+
+---
+
+8. Performance + Structure
+
+---
+
+* Keep code modular:
+
+  * ai.js → decisions + learning
+  * agent.js → movement + animation
+  * memory.js → storing patterns
+  * ui.js → controls + chat
+
+---
+
+9. DO NOT:
+
+---
+
+* Do NOT remove existing features
+* Do NOT convert this into a chatbot app
+* Do NOT replace the 3D system
+
+---
+
+10. Implementation Order:
+
+---
+
+1. Add moving AI agent
+2. Restrict building to nearby area
+3. Add reward system
+4. Add memory/learning
+5. Add simple chat responses
+
+Focus on making the AI feel like a living entity in the world, not just a script.

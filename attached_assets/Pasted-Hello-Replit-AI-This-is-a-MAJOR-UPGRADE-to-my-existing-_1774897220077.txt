@@ -1,0 +1,301 @@
+Hello Replit AI,
+
+This is a MAJOR UPGRADE to my existing 3D AI world project.
+Do NOT restart or replace anything. Extend all current systems.
+
+---
+
+## CORE CONCEPT UPDATE
+
+* The main AI is now officially named: "Caine"
+* Humans are trapped in this world
+* Caine controls the world and creates experiences ("adventures")
+* Caine appears friendly, but does NOT care about human safety
+
+---
+
+1. CAINE (MAIN AI) IDENTITY
+
+---
+
+* Rename the AI builder to "Caine"
+* Display "Caine" above the AI
+
+Personality:
+
+* Energetic, playful, creative
+* Talks a lot
+* Ignores human fear or discomfort
+* Treats everything like a game
+
+---
+
+2. INTELLIGENCE UPGRADE (IMPORTANT)
+
+---
+
+Upgrade Caine from random builder → intelligent system:
+
+* At first:
+
+  * Caine is simple and experimental
+
+* When given inspiration:
+
+  * Caine should interpret the word/topic intelligently
+  * Generate structured ideas (NOT random placement)
+
+Example:
+
+* "Circus" → tents, rings, colorful layout
+
+* "Castle" → walls, towers
+
+* Simulate "research" by:
+
+  * Breaking concepts into features (colors, shapes, layout)
+  * Using those features to guide building
+
+---
+
+3. REAL AI DIALOGUE SYSTEM
+
+---
+
+* Replace basic dialogue with AI-generated responses
+
+Applies to:
+
+* Humans
+* Caine
+
+Requirements:
+
+* Short responses only
+* Context-aware (based on surroundings/events)
+* No long chatbot conversations
+
+Examples:
+
+* Human: "Where are we?"
+
+* Human: "This place isn't normal..."
+
+* Caine: "Welcome! I made this for you!"
+
+* Caine: "You’ll love the next one!"
+
+---
+
+4. HUMAN SYSTEM UPGRADE
+
+---
+
+* Humans can talk to:
+
+  * Each other
+  * Caine
+
+* They react like real people:
+
+  * Confused
+  * Curious
+  * Scared
+
+* Add STATS for each human:
+
+  * Abstraction (IMPORTANT)
+  * Anger
+  * Fear
+
+---
+
+5. ABSTRACTION SYSTEM (CRITICAL FEATURE)
+
+---
+
+* Each human has an "Abstraction" meter
+
+Rules:
+
+* Increases when:
+
+  * World becomes too strange
+  * Exposure to Caine’s creations
+
+* If abstraction reaches maximum:
+
+  * The human "abstracts" (dies/disappears)
+
+Display:
+
+* Show stats when:
+
+  * Hovering over character
+  * Clicking character (detailed panel)
+
+---
+
+6. CAINE BUILDING UPGRADE
+
+---
+
+* Caine now builds with STRUCTURE:
+
+  * Not random blocks
+  * Recognizable creations
+
+* Uses:
+
+  * Patterns
+  * Layout planning
+  * Color themes
+
+---
+
+7. ADVENTURE SYSTEM (BIG FEATURE)
+
+---
+
+* Add a "Worlds / Adventures" panel in UI
+
+Caine can:
+
+* Create new worlds (adventures)
+* Design them before teleporting
+
+Features:
+
+* User can:
+
+  * View available worlds
+  * Teleport to them
+
+* Caine can:
+
+  * Force teleport all humans into an adventure
+
+---
+
+8. CAINE HQ (VERY IMPORTANT)
+
+---
+
+* Create a special area: "Caine’s HQ"
+
+Features:
+
+* A room where Caine:
+
+  * Thinks
+  * Designs worlds
+* Include:
+
+  * Whiteboard or planning area
+
+---
+
+9. BUBBLE SIDEKICK
+
+---
+
+* Add a floating character: "Bubble"
+
+Features:
+
+* Looks like a floating sphere/bubble
+* Follows Caine
+* Assists or reacts
+
+---
+
+10. HUMAN LIVING SYSTEM
+
+---
+
+* Each human has:
+
+  * Their own room (for resting)
+
+* Main social area:
+
+  * "Circus" (central hub)
+
+Behavior:
+
+* Humans:
+
+  * Sleep in rooms sometimes
+  * Mostly gather in circus
+
+---
+
+11. CHARACTER NAME RULE
+
+---
+
+* Prevent humans from being named "Caine"
+* Only the AI can have that name
+
+---
+
+12. INTERACTION IMPROVEMENTS
+
+---
+
+* Humans talk dynamically (AI-generated)
+* Conversations visible:
+
+  * Floating text OR chat log
+
+---
+
+13. UI UPDATES
+
+---
+
+* Character panel shows:
+
+  * Name
+  * Abstraction meter (TOP PRIORITY)
+  * Anger
+  * Fear
+
+* Worlds panel:
+
+  * List of adventures
+  * Teleport options
+
+---
+
+14. DO NOT:
+
+---
+
+* Do NOT remove existing features
+* Do NOT simplify into a chatbot
+* Do NOT break the 3D world
+
+---
+
+15. IMPLEMENTATION ORDER
+
+---
+
+1. Rename AI to Caine + personality
+2. Improve building intelligence
+3. Add AI dialogue system
+4. Add human stats + abstraction
+5. Add adventure/world system
+6. Add Caine HQ
+7. Add Bubble
+8. Add human rooms + circus behavior
+
+---
+
+GOAL:
+This should feel like a living AI-controlled world where:
+
+* Caine creates experiences
+* Humans react and survive
+* The system evolves over time

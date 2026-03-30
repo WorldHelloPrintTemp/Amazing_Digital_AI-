@@ -1,0 +1,183 @@
+Hello Replit AI,
+
+This is an UPGRADE to my existing 3D AI world project. Do NOT restart or replace anything. Extend the current system.
+
+IMPORTANT CONCEPT CHANGE:
+
+* The characters added are NOT AI.
+* They are HUMAN players who were teleported into this world while wearing a headset.
+* They should behave like real people reacting to a strange environment.
+
+---
+
+1. Add Character Creation System
+
+---
+
+* Add a UI button: "Add Character"
+
+* When clicked, open a menu with:
+
+  1. Name input (e.g. "Caine")
+  2. "Personality / Behavior" (text input)
+  3. "Appearance" (text input)
+
+* When submitted:
+
+  * Spawn a human character into the 3D world
+  * This character CANNOT build
+
+---
+
+2. Human Character Properties
+
+---
+
+Each character must have:
+
+* Name
+
+* Personality description
+
+* Appearance description
+
+* Position in world
+
+* Display the NAME above their head as floating text
+
+---
+
+3. Visual Representation
+
+---
+
+* Characters should look like simple humanoids (capsule or blocky human)
+* Add a small headset/visor on their head to show they were "teleported in"
+* Slight visual differences based on appearance description
+
+---
+
+4. Human Behavior System
+
+---
+
+* Humans should behave like real people:
+
+  * Walk around and explore
+  * Look at structures the AI builds
+  * React to the environment
+
+* Behavior based on personality:
+
+  * "Curious" → explores a lot
+  * "Scared" → stays away from AI
+  * "Creative" → follows the builder AI closely
+
+---
+
+5. Interaction & Dialogue (IMPORTANT)
+
+---
+
+* Humans talk to:
+
+  * Each other
+  * The AI builder
+
+* Show conversations visually:
+
+  * Floating text above heads AND/OR
+  * Chat log panel
+
+* Dialogue should feel human, like:
+
+  * "Where are we?"
+  * "Did you build this?"
+  * "This place is weird..."
+  * "I think that thing is alive"
+
+* Keep messages SHORT and contextual
+
+---
+
+6. Double Click POV System
+
+---
+
+* When user DOUBLE CLICKS a human:
+
+  * Open a viewport showing what THEY see
+  * This acts as their perspective camera
+
+---
+
+7. Special Role: "Caine"
+
+---
+
+* If a human is named "Caine":
+
+  * They gain a special role:
+
+    * They can MODIFY or BUILD the BODY of the AI agent
+
+Example:
+
+* Change AI appearance over time
+
+* Adjust size, shape, or parts
+
+* This should happen gradually and visually, like:
+
+  * Adding parts
+  * Reshaping the AI body
+
+---
+
+8. System Separation
+
+---
+
+Keep systems clearly separate:
+
+* Builder AI → builds structures
+* Humans → explore, react, talk
+
+Humans should NOT place blocks.
+
+---
+
+9. Code Structure
+
+---
+
+Add:
+
+* human.js → human logic
+* dialogue.js → conversations
+* humanUI.js → creation menu
+
+---
+
+10. DO NOT:
+
+---
+
+* Do NOT turn humans into chatbots
+* Do NOT remove existing AI builder system
+* Do NOT remove current features
+
+---
+
+11. Implementation Order:
+
+---
+
+1. Add "Add Character" menu
+2. Spawn human with name label + headset
+3. Add movement and personality-based behavior
+4. Add dialogue system
+5. Add POV system
+6. Add "Caine" special ability
+
+Focus on making the humans feel like real people trapped inside the AI world.

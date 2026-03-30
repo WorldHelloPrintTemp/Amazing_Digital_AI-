@@ -177,6 +177,41 @@ export class Agent {
     setTimeout(() => { this.armR.rotation.x = 0; }, 200);
   }
 
+  applyModification(count: number) {
+    if (count === 1) {
+      const ring = new THREE.Mesh(
+        new THREE.TorusGeometry(0.32, 0.04, 8, 24),
+        new THREE.MeshLambertMaterial({ color: 0xff66cc, emissive: 0xff66cc, emissiveIntensity: 0.9 })
+      );
+      ring.rotation.x = Math.PI / 2;
+      ring.position.set(0, 0.55, 0);
+      this.group.add(ring);
+    } else if (count === 2) {
+      (this.body.material as THREE.MeshLambertMaterial).color.setHex(0xff44aa);
+      (this.body.material as THREE.MeshLambertMaterial).emissive.setHex(0x441133);
+      (this.body.material as THREE.MeshLambertMaterial).emissiveIntensity = 0.4;
+    } else if (count === 3) {
+      this.group.scale.set(1.18, 1.18, 1.18);
+    } else if (count === 4) {
+      const spike1 = new THREE.Mesh(
+        new THREE.ConeGeometry(0.06, 0.22, 5),
+        new THREE.MeshLambertMaterial({ color: 0x00ffcc, emissive: 0x00ffcc, emissiveIntensity: 1 })
+      );
+      spike1.position.set(0.22, 0.75, 0);
+      this.group.add(spike1);
+      const spike2 = new THREE.Mesh(
+        new THREE.ConeGeometry(0.06, 0.22, 5),
+        new THREE.MeshLambertMaterial({ color: 0x00ffcc, emissive: 0x00ffcc, emissiveIntensity: 1 })
+      );
+      spike2.position.set(-0.22, 0.75, 0);
+      this.group.add(spike2);
+    } else if (count >= 5) {
+      this.glow.color.setHex(0xff44cc);
+      this.glow.intensity = 2.8;
+      this.glow.distance = 6;
+    }
+  }
+
   reset() {
     this.posX = 0;
     this.posY = 0;
